@@ -1,113 +1,139 @@
-    # UEI Color Profile for Irssi (adopted from UEI-Logg / usbrep)
-    
-    default_color = "-1";
-    info_eol = "false";  
-    replaces = { "[]=" = "%Z00875F$*%n"; };
-    
-    abstracts = {
-      # Structure & headings
-      line_start = "%Z00875F-%Z5FFF87!%Z00875F-%n ";
-      timestamp = "%Z808080$*%n"; 
-      hilight = "%ZFF87D7%_$*%_%n";
-      error = "%ZFF0000%_$*%_%n"; 
-  
-      channel = "%Z87D7FF$*%n";
-      nick = "%ZEEEEEE$*%n"; 
-      nickhost = "[%Z00AFAF$*%n]";
-      server = "%Z87D7FF$*%n";
-      comment = "[%Z808080$*%n]";
-      reason = "{comment $*}";
-      mode = "{comment $*}";
-  
-      # Channel events
-      channick_hilight = "%Z5FFF87$*%n";
-      chanhost_hilight = "{nickhost %Z00AFAF$*%n}"; 
-      channick = "%ZFFD75F$*%n";
-      chanhost = "{nickhost $*}"; 
-      channelhilight = "%Z87D7FF$*%n"; 
-      ban = "%ZFF0000$*%n"; 
-  
-      # Messages
-      msgnick = "%Z00875F<%ZEEEEEE$0%ZFFD75F$1-%Z00875F>%n %|";
-      ownmsgnick = "{msgnick $0 $1-}";
-      ownnick = "%ZFF8700$*%n"; 
-      pubnick = "%ZFFD75F$*%n";
-      pubmsgmenick = "%Z00875F<%ZFF87D7$0$1-%Z00875F>%n %|"; 
-      menick = "%ZFF87D7$*%n";
-      pubmsghinick = "{msgnick $1 $0$2-%n}";
-      msgchannel = "%Z00875F:%Z87D7FF$*%n";
-  
-      privmsg = "[%ZFF87D7$0%n(%Z00AFAF$1-%n)] ";
-      ownprivmsg = "[%ZFF8700$0%n(%Z87D7FF$1-%n)] ";
-      ownprivmsgnick = "{msgnick $*}"; 
-      ownprivnick = "%ZFF8700$*%n"; 
-      privmsgnick = "{msgnick %ZFF87D7$*%n}"; 
-  
-      # Actions (/me)
-      action_core = "%Z87D7FF * $*%n";
-      action = "{action_core $*} ";
-      ownaction = "{action $*}"; 
-      ownaction_target = "{action_core $0}%Z00875F:%Z87D7FF$1%n ";
-      pvtaction = "%ZFF87D7 (*) $*%n ";
-      pvtaction_query = "{action $*}";
-      pubaction = "{action $*}";
-  
-      # Notices & CTCP
-      ownnotice = "[%ZFF8700$0%n(%Z87D7FF$1-%n)] ";
-      notice = "%Z00875F-%Z5FFF87$*%Z00875F-%n "; 
-      pubnotice_channel = "%Z00875F:%Z87D7FF$*";
-      pvtnotice_host = "(%Z00AFAF$*%n)";
-      servernotice = "%Z5FFF87!$*%n ";
-      ownctcp = "[%ZFF8700$0%n(%Z87D7FF$1-%n)] ";
-      ctcp = "%Z00AFAF$*%n";
-      wallop = "%ZEEEEEE$*%n: ";
-      wallop_nick = "%n$*";
-      wallop_action = "%ZEEEEEE * $*%n ";
-  
-      # Netsplits & statusbars (UEI top/bottom bars + Sea Blue/Orange active)
-      netsplit = "%ZFF0000$*%n"; 
-      netjoin = "%Z5FFF87$*%n";
-      names_prefix = "";
-      names_nick = "[%_$0%_%ZFFD75F$1-%n] ";
-      names_nick_op = "{names_nick %Z5FFF87$0 $1-}";
-      names_nick_halfop = "{names_nick %Z00AFAF$0 $1-}"; 
-      names_nick_voice = "{names_nick %ZD7AF00$0 $1-}";
-      names_users = "[%ZEEEEEE$*%n]";
-      names_channel = "%Z87D7FF$*%n"; 
-  
-      dcc = "%Z5FFF87$*%n"; 
-      dccfile = "%ZEEEEEE$*%n";
-      dccownmsg = "[%ZFF8700$0%n($1-%n)] ";
-      dccownnick = "%ZFF8700$*%n";
-      dccownquerynick = "%ZEEEEEE$*%n"; 
-      dccownaction = "{action $*}";
-      dccownaction_target = "{action_core $0}%Z00875F:%Z87D7FF$1%n ";
-      dccmsg = "[%Z5FFF87$1-%n(%Z00AFAF$0%n)] ";
-      dccquerynick = "%Z5FFF87$*%n";
-      dccaction = "%ZEEEEEE (*dcc*) $*%n %|"; 
-  
-      # UEI Top & Bottom Status Bars (Dark Grey #303030 on Light Grey #BCBCBC)
-      sb_background = "%zBCBCBC%Z303030"; 
-      sb_prompt_bg = "%z00005F%ZFFD75F"; 
-      sb_info_bg = "%z005F87%ZFF8700"; 
-      sb_topic_bg = "%zBCBCBC%Z303030"; 
-  
-      sbstart = "";
-      sbend = " ";                                                                                                   
-      topicsbstart = "{sbstart $*}";
-      topicsbend = "{sbend $*}";
-      prompt = "%Z00875F[%ZFFD75F$*%Z00875F]%n ";
-  
-      sb = " %Z00875F[%Z303030$*%Z00875F]%zBCBCBC";
-      sbmode = "(%Z00875F+$*%Z303030)";
-      sbaway = " (%ZFF8700away%Z303030)";
-      sbservertag = ":$0 (change with ^X)";
-      sbnickmode = "$0";
-  
-      sb_act_sep = "%Z00875F$*";
-      sb_act_text = "%Z303030$*";
-      sb_act_msg = "%z005F87%ZFF8700 $* %zBCBCBC";
-      sb_act_hilight = "%z00005F%ZFF87D7 $* %zBCBCBC";
-      sb_act_hilight_color = "$0$1-%n";
-    };
+# UEI Color Profile for Irssi (adopted from UEI-Logg / usbrep)
+#
+# Terminal base colors (set via OSC 10/11 in the irssi-uei alias):
+#   Background : #00005F (deep navy)
+#   Foreground : #FFD75F (warm gold)
+#
+# Palette reference:
+#   #00875F  Teal green    - brackets, separators, structural chrome
+#   #5FFF87  Mint green    - highlights, notices, netjoins, ops, DCC
+#   #87D7FF  Sky blue      - channels, servers, actions
+#   #00AFAF  Cyan          - hostmasks, CTCP, halfops
+#   #FFD75F  Warm gold     - public nicks, prompt, default text
+#   #D7AF00  Dark gold     - voiced nicks
+#   #FF8700  Orange        - own nick/messages, active statusbar pill
+#   #FF87D7  Pink          - highlights, mentions, private messages
+#   #FF5F5F  Coral red     - errors, bans, netsplits (readable on #00005F)
+#   #EEEEEE  Near white    - general nicks, mode prefixes, wallops
+#   #808080  Medium grey   - timestamps, comments/reasons
+#   #BCBCBC  Light grey    - statusbar background
+#   #303030  Dark grey     - statusbar foreground
+#   #005F87  Sea blue      - info/activity statusbar pill background
 
+default_color = "-1";
+info_eol = "false";
+
+# Automatically color literal [, ], and = across abstracts
+replaces = { "[]=" = "%Z00875F$*%n"; };
+
+abstracts = {
+  # Structure & headings
+  line_start = "%Z00875F-%Z5FFF87!%Z00875F-%n ";
+  timestamp = "%Z808080$*%n";
+  hilight = "%ZFF87D7%_$*%_%n";
+  error = "%ZFF5F5F%_$*%_%n";
+
+  channel = "%Z87D7FF$*%n";
+  nick = "%ZEEEEEE$*%n";
+  nickhost = "[%Z00AFAF$*%n]";
+  server = "%Z87D7FF$*%n";
+  comment = "[%Z808080$*%n]";
+  reason = "{comment $*}";
+  mode = "{comment $*}";
+
+  # Channel events
+  channick_hilight = "%Z5FFF87$*%n";
+  chanhost_hilight = "{nickhost %Z5FFF87$*%n}";
+  channick = "%ZFFD75F$*%n";
+  chanhost = "{nickhost $*}";
+  channelhilight = "%Z87D7FF$*%n";
+  ban = "%ZFF5F5F$*%n";
+
+  # Messages
+  msgnick = "%Z00875F<%ZEEEEEE$0%ZFFD75F$1-%Z00875F>%n %|";
+  ownmsgnick = "{msgnick $0 $1-}";
+  ownnick = "%ZFF8700$*%n";
+  pubnick = "%ZFFD75F$*%n";
+  pubmsgmenick = "%Z00875F<%ZFF87D7$0$1-%Z00875F>%n %|";
+  menick = "%ZFF87D7$*%n";
+  pubmsghinick = "{msgnick $1 $0$2-%n}";
+  msgchannel = "%Z00875F:%Z87D7FF$*%n";
+
+  privmsg = "[%ZFF87D7$0%n(%Z00AFAF$1-%n)] ";
+  ownprivmsg = "[%ZFF8700$0%n(%Z87D7FF$1-%n)] ";
+  ownprivmsgnick = "{msgnick $*}";
+  ownprivnick = "%ZFF8700$*%n";
+  privmsgnick = "{msgnick %ZFF87D7$*%n}";
+
+  # Actions (/me)
+  action_core = "%Z87D7FF * $*%n";
+  action = "{action_core $*} ";
+  ownaction = "{action $*}";
+  ownaction_target = "{action_core $0}%Z00875F:%Z87D7FF$1%n ";
+  pvtaction = "%ZFF87D7 (*) $*%n ";
+  pvtaction_query = "{action $*}";
+  pubaction = "{action $*}";
+
+  # Notices & CTCP
+  ownnotice = "[%ZFF8700$0%n(%Z87D7FF$1-%n)] ";
+  notice = "%Z00875F-%Z5FFF87$*%Z00875F-%n ";
+  pubnotice_channel = "%Z00875F:%Z87D7FF$*%n";
+  pvtnotice_host = "(%Z00AFAF$*%n)";
+  servernotice = "%Z5FFF87!$*%n ";
+  ownctcp = "[%ZFF8700$0%n(%Z87D7FF$1-%n)] ";
+  ctcp = "%Z00AFAF$*%n";
+  wallop = "%ZEEEEEE$*%n: ";
+  wallop_nick = "%n$*";
+  wallop_action = "%ZEEEEEE * $*%n ";
+
+  # Netsplits & netjoins
+  netsplit = "%ZFF5F5F$*%n";
+  netjoin = "%Z5FFF87$*%n";
+
+  # /names list
+  names_prefix = "";
+  names_nick = "[%_$0%_%ZFFD75F$1-%n] ";
+  names_nick_op = "{names_nick %Z5FFF87$0 $1-}";
+  names_nick_halfop = "{names_nick %Z00AFAF$0 $1-}";
+  names_nick_voice = "{names_nick %ZD7AF00$0 $1-}";
+  names_users = "[%ZEEEEEE$*%n]";
+  names_channel = "%Z87D7FF$*%n";
+
+  # DCC
+  dcc = "%Z5FFF87$*%n";
+  dccfile = "%ZEEEEEE$*%n";
+  dccownmsg = "[%ZFF8700$0%n($1-%n)] ";
+  dccownnick = "%ZFF8700$*%n";
+  dccownquerynick = "%ZEEEEEE$*%n";
+  dccownaction = "{action $*}";
+  dccownaction_target = "{action_core $0}%Z00875F:%Z87D7FF$1%n ";
+  dccmsg = "[%Z5FFF87$1-%n(%Z00AFAF$0%n)] ";
+  dccquerynick = "%Z5FFF87$*%n";
+  dccaction = "%ZEEEEEE (*dcc*) $*%n %|";
+
+  # UEI top & bottom statusbars (dark grey #303030 on light grey #BCBCBC,
+  # with sea-blue/orange activity pills and navy/pink highlight pills)
+  sb_background = "%zBCBCBC%Z303030";
+  sb_prompt_bg = "%z00005F%ZFFD75F";
+  sb_info_bg = "%z005F87%ZFF8700";
+  sb_topic_bg = "%zBCBCBC%Z303030";
+
+  sbstart = "";
+  sbend = " ";
+  topicsbstart = "{sbstart $*}";
+  topicsbend = "{sbend $*}";
+  prompt = "[%ZFFD75F$*]%n ";
+
+  # Restore %zBCBCBC after [ and ] since `replaces` appends %n to brackets
+  sb = " [%zBCBCBC%Z303030$*]%zBCBCBC";
+  sbmode = "(%Z00875F+$*%Z303030)";
+  sbaway = " %z005F87%ZFF8700 away %zBCBCBC%Z303030";
+  sbservertag = ":$0 (change with ^X)";
+  sbnickmode = "$0";
+
+  sb_act_sep = "%Z00875F$*";
+  sb_act_text = "%Z303030$*";
+  sb_act_msg = "%z005F87%ZFF8700 $* %zBCBCBC";
+  sb_act_hilight = "%z00005F%ZFF87D7 $* %zBCBCBC";
+  sb_act_hilight_color = "$0$1-%zBCBCBC%Z303030";
+};
